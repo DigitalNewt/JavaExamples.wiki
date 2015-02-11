@@ -1,4 +1,4 @@
-Here are a list of design patterns I developed in Java and Maven.
+Here is a list of design patterns I developed in Java with Maven and jUnit.
 
 **Design Patterns**
 * [Strategy](https://github.com/DigitalNewt/JavaExamples/tree/master/Design%20Patterns/Strategy)
